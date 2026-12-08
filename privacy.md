@@ -143,7 +143,7 @@ Because Lightning TOPIK keeps your study data on your device, with no study data
 
 ## 7. DO WE COLLECT INFORMATION FROM MINORS?
 
-Our Services are not directed to children under 14 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. The App has no accounts, no chat, no public profiles and no contact lists. Friend codes are anonymous codes that people may choose to share outside the App, and the App never shows who claimed a code. The iPhone App shows no advertising; the Android App, which shows ads, is listed on Google Play for users aged 18 and over. If you believe a child has provided us personal information through the support email, contact us and we will delete it.
+Our Services are not directed to children under 14 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. The App has no accounts, no chat, no public profiles and no contact lists. Friend codes are anonymous codes that people may choose to share outside the App, and the App never shows who claimed a code. The iPhone App shows no advertising; the Android App, which shows ads, is listed on Google Play for users aged 18 and over. The TOPIK alerts email list is not meant for children under 14: please do not sign up if you are under 14. If you believe a child has provided us personal information through the support email or the email list, contact us and we will delete it.
 
 ## 8. INTERNATIONAL DATA TRANSFERS
 
