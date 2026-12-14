@@ -4,7 +4,7 @@ title: Terms of Use
 
 # TERMS OF USE
 
-**Last updated November 19, 2026**
+**Last updated December 15, 2026**
 
 ## AGREEMENT TO OUR LEGAL TERMS
 
