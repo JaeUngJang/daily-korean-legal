@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # PRIVACY POLICY
 
-**Last updated November 27, 2026**
+**Last updated December 15, 2026**
 
 This Privacy Notice for **unglazed** ("**we**," "**us**," or "**our**") explains how and why we collect, store, use, and share ("**process**") your information when you use our mobile applications — including **Lightning TOPIK** and its widgets, or any other app of ours that links to this Privacy Notice — (the "**Apps**"), visit our websites — including [lightning-topik.com](https://lightning-topik.com) — (the "**Site**"), or otherwise interact with us, such as through customer support, feedback, surveys, or social media (collectively, the "**Services**").
 
