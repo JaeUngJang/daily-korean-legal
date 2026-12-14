@@ -30,7 +30,7 @@ Lightning TOPIK is a vocabulary app for the Test of Proficiency in Korean (TOPIK
 
 **On Android:**
 
-  * **Free, with ads.** Every TOPIK level, every new word and every review, at no charge. The App shows ads from Google AdMob on the Home tab, above the word card during a review, and on the page after a session; never during onboarding or on your first day. The [Privacy Policy](privacy.md) (Section 2) explains the ads and your consent choices.
+  * **Free, with ads.** Every TOPIK level, every new word and every review, at no charge. Free versions of the App may show ads, and an ad-free upgrade removes them where offered. The [Privacy Policy](privacy.md) (Section 2) explains the ads and your consent choices.
   * **Remove ads.** A one-time in-app purchase that removes the ads, for as long as the App is offered. It adds no study features, since everything is already free, and it helps keep the App running. It is not a subscription and is never charged again. The price is shown in the App before you buy.
   * **Payment and refunds.** Purchases are processed by Google through Google Play under Google Play's terms. Refund requests are handled by Google under the [Google Play refund policies](https://support.google.com/googleplay/answer/2479637). If you reinstall the App or use a new device signed in with the same Google account, the App finds your purchase when it opens; you can also tap Restore on the Remove ads screen in Profile.
   * **Ads.** Ads are provided by Google. We do not choose, endorse or take responsibility for the products and services they advertise, and any dealings with an advertiser are between you and that advertiser.
@@ -61,7 +61,7 @@ You may not access or use the Services for any purpose other than that for which
 
 ## 7. THIRD-PARTY SERVICES
 
-The App relies on Apple (App Store purchases, on-device frameworks and DeviceCheck), Google Analytics for Firebase (usage events), Google Cloud (our friend-code server), RevenueCat (purchase records; see [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy)), and, on Android, Google Play (purchases and Play Integrity) and Google AdMob with its User Messaging Platform (ads and consent). We are not responsible for third-party services' availability.
+The App relies on third-party services for purchases, analytics, hosting, content delivery and, in free versions, ads, which are listed in the [Annex of the Privacy Policy](privacy.md#11-annex-service-providers-and-international-transfers). We are not responsible for third-party services' availability.
 
 ## 8. SERVICES MANAGEMENT
 
