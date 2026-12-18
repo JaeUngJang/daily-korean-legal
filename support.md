@@ -48,17 +48,13 @@ Open iOS Settings › Lightning TOPIK › Notifications and allow notifications,
 
 ## Android
 
-### What is free on Android, and what does Remove ads do?
+### What is free on Android, and what does Lifetime add?
 
-Everything is free on Android: every TOPIK level, every new word and every review. The App shows ads, on Home, above the word card during a review and after a session, but never during onboarding or on your first day. Remove ads is a one-time purchase that turns the ads off and helps keep the App running. It is not a subscription.
+Every TOPIK level is free, with five new words a day and every review of the words you have started, with no ads. Lifetime is a one-time purchase that removes the daily limit on new words. It is not a subscription. If you previously bought Remove ads or redeemed a code, you already have Lifetime.
 
-### I bought Remove ads. How do I get it back on a new phone?
+### I bought Lifetime (or Remove ads). How do I get it back on a new phone?
 
-Sign in to Google Play with the same Google account and install the App; it finds your purchase when it opens. You can also open Profile › Remove ads and tap Restore.
-
-### How do I change my ad privacy choices?
-
-Where the law asks for consent (for example in the European Economic Area, the United Kingdom and Switzerland), open Profile › Privacy choices. Everywhere, you can reset or delete your advertising ID in your Android settings. See the [Privacy Policy](privacy.md), Section 2.
+Sign in to Google Play with the same Google account and install the App; it finds your purchase when it opens. You can also open Profile and tap Restore purchases.
 
 ### How do I add the word widget on Android?
 
