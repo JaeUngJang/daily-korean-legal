@@ -4,7 +4,7 @@ title: Terms of Use
 
 # TERMS OF USE
 
-**Last updated December 15, 2026**
+**Last updated [RELEASE DATE — replace with Android 1.0.18 release date]**
 
 ## AGREEMENT TO OUR LEGAL TERMS
 
@@ -20,7 +20,7 @@ These Legal Terms constitute a legally binding agreement made between you and un
 
 Lightning TOPIK is a vocabulary app for the Test of Proficiency in Korean (TOPIK): word cards with moving pictures and audio, a study plan paced to your exam date, scheduled reviews, and a widget (on iPhone, on the lock screen; on Android, on the Home screen). It is offered for iPhone on the App Store and for Android on Google Play. The information provided when using the Services is not intended for distribution in any jurisdiction where such distribution would be contrary to law.
 
-## 2. FREE USE, LIFETIME AND REMOVE ADS
+## 2. FREE USE AND LIFETIME
 
 **On iPhone:**
 
@@ -30,12 +30,11 @@ Lightning TOPIK is a vocabulary app for the Test of Proficiency in Korean (TOPIK
 
 **On Android:**
 
-  * **Free, with ads.** Every TOPIK level, every new word and every review, at no charge. Free versions of the App may show ads, and an ad-free upgrade removes them where offered. The [Privacy Policy](privacy.md) (Section 2) explains the ads and your consent choices.
-  * **Remove ads.** A one-time in-app purchase that removes the ads, for as long as the App is offered. It adds no study features, since everything is already free, and it helps keep the App running. It is not a subscription and is never charged again. The price is shown in the App before you buy.
-  * **Payment and refunds.** Purchases are processed by Google through Google Play under Google Play's terms. Refund requests are handled by Google under the [Google Play refund policies](https://support.google.com/googleplay/answer/2479637). If you reinstall the App or use a new device signed in with the same Google account, the App finds your purchase when it opens; you can also tap Restore on the Remove ads screen in Profile.
-  * **Ads.** Ads are provided by Google. We do not choose, endorse or take responsibility for the products and services they advertise, and any dealings with an advertiser are between you and that advertiser.
+  * **Free.** Every TOPIK level, five new words a day, and every review of the words you have started, at no charge and with no ads.
+  * **Lifetime.** A one-time in-app purchase that removes the daily limit on new words, for as long as the App is offered. It is not a subscription and is never charged again. The price is shown in the App before you buy. The former Remove ads purchase (or a redeemed code) is the Lifetime unlock.
+  * **Payment and refunds.** Purchases are processed by Google through Google Play under Google Play's terms. Refund requests are handled by Google under the [Google Play refund policies](https://support.google.com/googleplay/answer/2479637). If you reinstall the App or use a new device signed in with the same Google account, the App finds your purchase when it opens; you can also open Profile and tap Restore purchases.
 
-**Friend codes and the squad price (iPhone and Android):** Each install of the App has a friend code. A new install can claim one friend's code, once, within 7 days of first opening the App. When three new installs have claimed one code, its owner and those three can each buy, separately, a one-time in-app purchase that gives the same as Lifetime on iPhone or Remove ads on Android, at a lower price shown in the App (the "squad price"). The squad price lasts 30 days from the moment the third friend claims the code; after that, three new installs can claim the owner's code again. If a lower price is on offer at the time, the App shows that price instead. The purchase is processed and refunded as described above. The squad price has no cash value and cannot be exchanged or transferred. We may refuse a claim, or end eligibility for the squad price, in cases of abuse, such as fake or repeated installs. The [Privacy Policy](privacy.md) (Section 1, Friend codes) explains what friend codes send and store.
+**Friend codes and the squad price (iPhone and Android):** Each install of the App has a friend code. A new install can claim one friend's code, once, within 7 days of first opening the App. When three new installs have claimed one code, its owner and those three can each buy, separately, a one-time in-app purchase that gives the same as Lifetime, at a lower price shown in the App (the "squad price"). The squad price lasts 30 days from the moment the third friend claims the code; after that, three new installs can claim the owner's code again. If a lower price is on offer at the time, the App shows that price instead. The purchase is processed and refunded as described above. The squad price has no cash value and cannot be exchanged or transferred. We may refuse a claim, or end eligibility for the squad price, in cases of abuse, such as fake or repeated installs. The [Privacy Policy](privacy.md) (Section 1, Friend codes) explains what friend codes send and store.
 
 ## 3. CONTENT AND INTELLECTUAL PROPERTY
 
@@ -61,7 +60,7 @@ You may not access or use the Services for any purpose other than that for which
 
 ## 7. THIRD-PARTY SERVICES
 
-The App relies on third-party services for purchases, analytics, hosting, content delivery and, in free versions, ads, which are listed in the [Annex of the Privacy Policy](privacy.md#11-annex-service-providers-and-international-transfers). We are not responsible for third-party services' availability.
+The App relies on third-party services for purchases, analytics, hosting, and content delivery, which are listed in the [Annex of the Privacy Policy](privacy.md#11-annex-service-providers-and-international-transfers). We are not responsible for third-party services' availability.
 
 ## 8. SERVICES MANAGEMENT
 
